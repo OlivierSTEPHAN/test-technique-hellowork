@@ -1,0 +1,71 @@
+.favorite-burst {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .offer-entrance {
+    animation: offer-appear 450ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+
+  .favorite-heart-pop {
+    animation: favorite-heart-pop 260ms ease-out;
+  }
+
+  .favorite-burst {
+    position: absolute;
+    inset: 0;
+    display: block;
+    pointer-events: none;
+  }
+
+  .favorite-ray {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+  }
+
+  .favorite-ray::before {
+    position: absolute;
+    top: -0.75px;
+    left: 0;
+    width: 5px;
+    height: 1.5px;
+    border-radius: 999px;
+    background: currentColor;
+    content: '';
+    animation: favorite-ray-out 420ms cubic-bezier(0.2, 0.65, 0.4, 1) both;
+  }
+
+  .favorite-ray:nth-child(even)::before {
+    width: 3px;
+  }
+}
+
+@keyframes offer-appear {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+}
+
+@keyframes favorite-heart-pop {
+  40% {
+    transform: scale(1.16);
+  }
+}
+
+@keyframes favorite-ray-out {
+  from {
+    opacity: 0;
+    transform: translateX(8px) scaleX(0.65);
+  }
+
+  20% {
+    opacity: 0.72;
+  }
+
+  to {
+    opacity: 0;
+    transform: translateX(21px);
+  }
+}

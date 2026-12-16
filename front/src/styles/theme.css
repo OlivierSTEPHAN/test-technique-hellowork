@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #f4f6f1;
+  --color-surface: #ffffff;
+  --color-ink: #172a22;
+  --color-muted: #52635a;
+  --color-line: #d7dfd8;
+  --color-control: #a7b6ac;
+  --color-accent: #1f6048;
+  --color-accent-strong: #164b38;
+  --color-accent-soft: #e7f2eb;
+  --color-danger: #9e2f38;
+  --radius-control: 0.625rem;
+  --radius-panel: 1rem;
+  --shadow-card: 0 1px 3px rgb(23 42 34 / 0.05);
+}
+
+@layer base {
+  body {
+    @apply min-h-screen bg-canvas font-sans text-ink antialiased;
+  }
+}

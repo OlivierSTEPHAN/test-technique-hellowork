@@ -1,0 +1,279 @@
+{
+  "offers": [
+    {
+      "id": "demo-01",
+      "title": "Développeur Full Stack React / Node.js (H/F)",
+      "description": "Participez au développement d'une plateforme SaaS, de la conception des fonctionnalités à leur mise en production. Vous maîtrisez JavaScript, React et Node.js et disposez d'au moins deux ans d'expérience en développement web.",
+      "url": "https://example.com/offres/demo-01",
+      "createdAt": "2026-12-15T08:30:00Z",
+      "location": "Rennes",
+      "company": "Nexalume Technologies",
+      "contract": "CDI",
+      "salary": "38 000 – 48 000 € brut/an"
+    },
+    {
+      "id": "demo-02",
+      "title": "Chargé de communication digitale (H/F)",
+      "description": "Animez les réseaux sociaux, créez des contenus éditoriaux et analysez les performances des campagnes digitales. Vous êtes créatif, autonome et titulaire d'un Bac+3 en communication ou marketing.",
+      "url": "https://example.com/offres/demo-02",
+      "createdAt": "2026-12-14T10:15:00Z",
+      "location": "Rennes",
+      "company": "Studio Velmora",
+      "contract": "CDD",
+      "salary": "27 000 – 32 000 € brut/an"
+    },
+    {
+      "id": "demo-03",
+      "title": "Assistant ressources humaines (H/F)",
+      "description": "Accompagnez l'équipe RH dans le recrutement, l'intégration des collaborateurs et la gestion administrative du personnel. Vous préparez un Bac+3 ou Bac+5 en ressources humaines et faites preuve de rigueur.",
+      "url": "https://example.com/offres/demo-03",
+      "createdAt": "2026-12-13T09:45:00Z",
+      "location": "Rennes",
+      "company": "Humavelle Conseil",
+      "contract": "Alternance",
+      "salary": null
+    },
+    {
+      "id": "demo-04",
+      "title": "Technicien support informatique (H/F)",
+      "description": "Assurez le support technique auprès des utilisateurs, diagnostiquez les incidents et participez au déploiement des équipements informatiques. Une bonne connaissance des environnements Windows et des réseaux est attendue.",
+      "url": "https://example.com/offres/demo-04",
+      "createdAt": "2026-12-12T14:20:00Z",
+      "location": "Rennes",
+      "company": "Kernavix Solutions",
+      "contract": "CDI",
+      "salary": "26 000 – 33 000 € brut/an"
+    },
+    {
+      "id": "demo-05",
+      "title": "Conseiller commercial B2B (H/F)",
+      "description": "Développez un portefeuille de clients professionnels, identifiez de nouvelles opportunités commerciales et négociez les contrats. Vous possédez un excellent relationnel et une première expérience dans la vente.",
+      "url": "https://example.com/offres/demo-05",
+      "createdAt": "2026-12-11T11:30:00Z",
+      "location": "Rennes",
+      "company": "Altorive Développement",
+      "contract": "CDI",
+      "salary": "32 000 – 45 000 € brut/an"
+    },
+    {
+      "id": "demo-06",
+      "title": "Préparateur de commandes (H/F)",
+      "description": "Préparez les commandes, contrôlez les marchandises et participez à la gestion des stocks dans un entrepôt logistique. Vous êtes organisé, dynamique et appréciez le travail en équipe. Débutants acceptés.",
+      "url": "https://example.com/offres/demo-06",
+      "createdAt": "2026-12-10T07:45:00Z",
+      "location": "Rennes",
+      "company": "Logivern Distribution",
+      "contract": "CDD",
+      "salary": null
+    },
+    {
+      "id": "demo-07",
+      "title": "Data Analyst (H/F)",
+      "description": "Analysez les données métiers, construisez des tableaux de bord et accompagnez les équipes dans leurs prises de décision. Vous maîtrisez SQL, Python et au moins un outil de visualisation de données.",
+      "url": "https://example.com/offres/demo-07",
+      "createdAt": "2026-12-09T13:00:00Z",
+      "location": "Rennes",
+      "company": "Quanteloria Analytics",
+      "contract": "CDI",
+      "salary": "36 000 – 46 000 € brut/an"
+    },
+    {
+      "id": "demo-08",
+      "title": "Comptable général (H/F)",
+      "description": "Prenez en charge la comptabilité courante, les rapprochements bancaires, les déclarations fiscales et la préparation des clôtures. Vous êtes titulaire d'un Bac+2 minimum en comptabilité et justifiez de deux ans d'expérience.",
+      "url": "https://example.com/offres/demo-08",
+      "createdAt": "2026-12-08T08:10:00Z",
+      "location": "Rennes",
+      "company": "Fiduciaire Ormélis",
+      "contract": "CDI",
+      "salary": "30 000 – 38 000 € brut/an"
+    },
+    {
+      "id": "demo-09",
+      "title": "UX/UI Designer junior (H/F)",
+      "description": "Concevez des interfaces web et mobiles, réalisez des prototypes et participez aux tests utilisateurs. Vous préparez un diplôme en design numérique et maîtrisez les fonctionnalités principales de Figma.",
+      "url": "https://example.com/offres/demo-09",
+      "createdAt": "2026-12-07T15:40:00Z",
+      "location": "Rennes",
+      "company": "Pixelavie Studio",
+      "contract": "Alternance",
+      "salary": null
+    },
+    {
+      "id": "demo-10",
+      "title": "Électricien bâtiment (H/F)",
+      "description": "Réalisez des installations électriques, effectuez les raccordements et assurez les opérations de maintenance sur différents chantiers. Vous disposez d'une formation en électricité et des habilitations adaptées.",
+      "url": "https://example.com/offres/demo-10",
+      "createdAt": "2026-12-06T09:20:00Z",
+      "location": "Rennes",
+      "company": "Voltérune Habitat",
+      "contract": "CDI",
+      "salary": "25 000 – 34 000 € brut/an"
+    },
+    {
+      "id": "demo-11",
+      "title": "Chef de projet marketing (H/F)",
+      "description": "Pilotez les campagnes marketing, coordonnez les prestataires et suivez les indicateurs de performance. Vous êtes diplômé en marketing et possédez au moins trois ans d'expérience en gestion de projet.",
+      "url": "https://example.com/offres/demo-11",
+      "createdAt": "2026-12-05T10:50:00Z",
+      "location": "Rennes",
+      "company": "Marevance Stratégie",
+      "contract": "CDD",
+      "salary": "34 000 – 42 000 € brut/an"
+    },
+    {
+      "id": "demo-12",
+      "title": "Vendeur en boutique de prêt-à-porter (H/F)",
+      "description": "Accueillez les clients, conseillez-les dans leurs achats et participez à la mise en valeur des collections ainsi qu'à la gestion des stocks. Vous avez le sens du service et un intérêt pour la mode.",
+      "url": "https://example.com/offres/demo-12",
+      "createdAt": "2026-12-04T12:15:00Z",
+      "location": "Rennes",
+      "company": "Maison Elvarine",
+      "contract": "CDD",
+      "salary": null
+    },
+    {
+      "id": "demo-13",
+      "title": "Ingénieur cybersécurité (H/F)",
+      "description": "Identifiez les vulnérabilités des systèmes d'information, améliorez les dispositifs de protection et participez à la gestion des incidents de sécurité. Vous maîtrisez les environnements Linux, les réseaux et les principes de sécurité informatique.",
+      "url": "https://example.com/offres/demo-13",
+      "createdAt": "2026-12-03T08:55:00Z",
+      "location": "Rennes",
+      "company": "Cybernorial Défense",
+      "contract": "CDI",
+      "salary": "45 000 – 60 000 € brut/an"
+    },
+    {
+      "id": "demo-14",
+      "title": "Cuisinier (H/F)",
+      "description": "Préparez des plats à partir de produits frais, participez à l'élaboration des menus et veillez au respect des normes d'hygiène alimentaire. Vous possédez un CAP cuisine ou une expérience équivalente.",
+      "url": "https://example.com/offres/demo-14",
+      "createdAt": "2026-12-02T11:10:00Z",
+      "location": "Rennes",
+      "company": "Les Tables de Néroane",
+      "contract": "CDI",
+      "salary": "24 000 – 30 000 € brut/an"
+    },
+    {
+      "id": "demo-15",
+      "title": "Développeur mobile Flutter (H/F)",
+      "description": "Participez à la création d'applications mobiles iOS et Android, développez de nouvelles fonctionnalités et contribuez aux tests automatisés. Vous préparez un diplôme en informatique et connaissez Dart ou un autre langage orienté objet.",
+      "url": "https://example.com/offres/demo-15",
+      "createdAt": "2026-12-01T14:35:00Z",
+      "location": "Rennes",
+      "company": "Mobélix Applications",
+      "contract": "Alternance",
+      "salary": null
+    },
+    {
+      "id": "demo-16",
+      "title": "Gestionnaire de paie (H/F)",
+      "description": "Établissez les bulletins de salaire, gérez les déclarations sociales et accompagnez les collaborateurs dans leurs démarches administratives. Vous maîtrisez la réglementation sociale et disposez d'une première expérience en gestion de paie.",
+      "url": "https://example.com/offres/demo-16",
+      "createdAt": "2026-11-30T09:25:00Z",
+      "location": "Rennes",
+      "company": "Païvoria Gestion",
+      "contract": "CDI",
+      "salary": "30 000 – 39 000 € brut/an"
+    },
+    {
+      "id": "demo-17",
+      "title": "Technicien de maintenance industrielle (H/F)",
+      "description": "Assurez la maintenance préventive et corrective des équipements de production, diagnostiquez les pannes et proposez des améliorations techniques. Vous possédez une formation en maintenance industrielle ou électromécanique.",
+      "url": "https://example.com/offres/demo-17",
+      "createdAt": "2026-11-29T07:30:00Z",
+      "location": "Rennes",
+      "company": "Mécavorn Industrie",
+      "contract": "CDI",
+      "salary": "29 000 – 37 000 € brut/an"
+    },
+    {
+      "id": "demo-18",
+      "title": "Assistant chef de projet événementiel (H/F)",
+      "description": "Contribuez à l'organisation d'événements professionnels, coordonnez les fournisseurs et participez à la communication auprès des participants. Vous préparez une formation en événementiel et possédez de bonnes capacités d'organisation.",
+      "url": "https://example.com/offres/demo-18",
+      "createdAt": "2026-11-28T10:05:00Z",
+      "location": "Rennes",
+      "company": "Événoria Créations",
+      "contract": "Alternance",
+      "salary": null
+    },
+    {
+      "id": "demo-19",
+      "title": "Infirmier diplômé d'État (H/F)",
+      "description": "Assurez les soins infirmiers, accompagnez les patients et participez à la coordination de l'équipe soignante. Vous êtes titulaire du diplôme d'État d'infirmier et faites preuve d'écoute, de rigueur et d'autonomie.",
+      "url": "https://example.com/offres/demo-19",
+      "createdAt": "2026-11-27T06:45:00Z",
+      "location": "Rennes",
+      "company": "Clinique Valdélune",
+      "contract": "CDD",
+      "salary": "30 000 – 38 000 € brut/an"
+    },
+    {
+      "id": "demo-20",
+      "title": "Product Owner (H/F)",
+      "description": "Définissez la vision produit, priorisez le backlog et collaborez avec les équipes techniques et design pour améliorer l'expérience utilisateur. Vous disposez de trois ans d'expérience en gestion de produit numérique et connaissez les méthodes agiles.",
+      "url": "https://example.com/offres/demo-20",
+      "createdAt": "2026-11-26T13:50:00Z",
+      "location": "Rennes",
+      "company": "Novarive Digital",
+      "contract": "CDI",
+      "salary": "42 000 – 55 000 € brut/an"
+    },
+    {
+      "id": "demo-21",
+      "title": "Agent d'accueil administratif (H/F)",
+      "description": "Assurez l'accueil physique et téléphonique, gérez les rendez-vous et traitez les dossiers administratifs. Vous maîtrisez les outils bureautiques et possédez une bonne expression orale et écrite.",
+      "url": "https://example.com/offres/demo-21",
+      "createdAt": "2026-11-25T08:00:00Z",
+      "location": "Rennes",
+      "company": "Servéliane Services",
+      "contract": "CDD",
+      "salary": null
+    },
+    {
+      "id": "demo-22",
+      "title": "Ingénieur DevOps / Cloud (H/F)",
+      "description": "Automatisez les déploiements, administrez les infrastructures cloud et améliorez la fiabilité des environnements de production. Vous maîtrisez Docker, Kubernetes, les pipelines CI/CD et les systèmes Linux.",
+      "url": "https://example.com/offres/demo-22",
+      "createdAt": "2026-11-24T16:10:00Z",
+      "location": "Rennes",
+      "company": "Cloudenn Infrastructure",
+      "contract": "CDI",
+      "salary": "44 000 – 58 000 € brut/an"
+    },
+    {
+      "id": "demo-23",
+      "title": "Chargé d'études environnementales (H/F)",
+      "description": "Réalisez des diagnostics environnementaux, analysez les impacts des projets d'aménagement et rédigez des rapports techniques. Vous êtes diplômé d'un Bac+5 en environnement, écologie ou ingénierie territoriale.",
+      "url": "https://example.com/offres/demo-23",
+      "createdAt": "2026-11-23T09:15:00Z",
+      "location": "Rennes",
+      "company": "Écovélis Ingénierie",
+      "contract": "CDD",
+      "salary": "29 000 – 36 000 € brut/an"
+    },
+    {
+      "id": "demo-24",
+      "title": "Graphiste et créateur de contenus (H/F)",
+      "description": "Créez des supports de communication print et digitaux, réalisez des visuels pour les réseaux sociaux et contribuez à l'identité graphique des clients. Vous préparez un diplôme en graphisme et maîtrisez les logiciels de création visuelle.",
+      "url": "https://example.com/offres/demo-24",
+      "createdAt": "2026-11-22T11:45:00Z",
+      "location": "Rennes",
+      "company": "Atelier Chroméline",
+      "contract": "Alternance",
+      "salary": null
+    },
+    {
+      "id": "demo-25",
+      "title": "Responsable logistique (H/F)",
+      "description": "Supervisez les flux de marchandises, coordonnez les équipes opérationnelles et optimisez les coûts de transport et de stockage. Vous justifiez d'au moins quatre ans d'expérience en logistique et possédez de solides compétences managériales.",
+      "url": "https://example.com/offres/demo-25",
+      "createdAt": "2026-11-21T14:00:00Z",
+      "location": "Rennes",
+      "company": "Transvélor Logistique",
+      "contract": "CDI",
+      "salary": "38 000 – 50 000 € brut/an"
+    }
+  ]
+}

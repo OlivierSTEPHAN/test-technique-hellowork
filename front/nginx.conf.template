@@ -1,0 +1,15 @@
+server {
+    listen 80;
+    root /usr/share/nginx/html;
+    index index.html;
+    resolver ${DNS_RESOLVER} valid=5s ipv6=off;
+
+    location /api/ {
+        set $api_upstream ${API_UPSTREAM};
+        proxy_pass $api_upstream;
+    }
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}

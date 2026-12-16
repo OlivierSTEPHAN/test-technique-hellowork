@@ -1,0 +1,23 @@
+{
+  "name": "offres-rennes-back",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch --clear-screen=false --include 'src/**/*' --include 'migrations/**/*.sql' src/server.ts",
+    "start": "node --enable-source-maps dist/server.js"
+  },
+  "dependencies": {
+    "fastify": "^5.6.0",
+    "node-cron": "^4.2.0",
+    "node-pg-migrate": "^9.0.1",
+    "pg": "^8.16.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.15.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}

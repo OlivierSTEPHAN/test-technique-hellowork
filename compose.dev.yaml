@@ -1,0 +1,25 @@
+services:
+  front:
+    image: offres-rennes-front-dev:local
+    build:
+      target: build
+    command: ["npm", "run", "dev", "--", "--host", "0.0.0.0", "--port", "80", "--strictPort"]
+    environment:
+      DEV_API_UPSTREAM: http://back:3001
+    volumes:
+      - ./front/src:/app/src:ro
+      - ./front/index.html:/app/index.html:ro
+      - ./front/vite.config.ts:/app/vite.config.ts:ro
+      - ./front/tsconfig.json:/app/tsconfig.json:ro
+
+  back:
+    image: offres-rennes-back-dev:local
+    build:
+      target: build
+    command: ["npm", "run", "dev"]
+    environment:
+      HOST: 0.0.0.0
+    volumes:
+      - ./back/src:/app/src:ro
+      - ./back/migrations:/app/migrations:ro
+      - ./back/tsconfig.json:/app/tsconfig.json:ro
